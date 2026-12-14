@@ -1,0 +1,29 @@
+# Blueprint Render : service web gratuit construit depuis le Dockerfile. Voir docs/deploiement.md.
+services:
+  - type: web
+    name: yombal
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/sante
+    envVars:
+      - key: DATABASE_OWNER_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: SECRETS_KEY
+        generateValue: true
+      - key: BREVO_API_KEY
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: S3_ENDPOINT
+        sync: false
+      - key: S3_BUCKET
+        sync: false
+      - key: S3_ACCESS_KEY_ID
+        sync: false
+      - key: S3_SECRET_ACCESS_KEY
+        sync: false

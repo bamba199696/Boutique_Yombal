@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.mail/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+.superpowers/
+
+.mail-e2e/
+.uploads/
+.eval/
